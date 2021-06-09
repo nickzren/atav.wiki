@@ -58,6 +58,7 @@ Finally, `--flashpca-plink-pruning` runs PCA and removes outliers.
 java -jar $ATAV_HOME/atav_trunk.jar
 --ped-map \
 --kinship \
+--flashpca \
 --flashpca-plink-pruning \
 --min-covered-case-percentage 95 --min-covered-ctrl-percentage 95 --min-coverage 10 \
 --variant atav/data/variant/informative_snvs.ld_pruned.txt.gz \
