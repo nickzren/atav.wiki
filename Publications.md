@@ -1,4 +1,4 @@
-## ATAV paper
+## Citing ATAV
 
 Ren, Z., Povysil, G., Hostyk, J.A. et al. ATAV: a comprehensive platform for population-scale genomic analyses. BMC Bioinformatics 22, 149 (2021). https://doi.org/10.1186/s12859-021-04071-1
 
